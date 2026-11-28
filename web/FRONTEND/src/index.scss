@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+[data-theme="dark"] {
+  --bg: #17120f;
+  --surface: #211914;
+  --surface-hover: #2d2119;
+  --surface-soft: #38291e;
+
+  --text: #f5efe6;
+  --text-secondary: #b9a897;
+
+  --border: #3a2c22;
+
+  --accent: #f4c542;
+  --accent-soft: #ffe29a;
+  --gradient: linear-gradient(135deg, #e9b936, #f7d66b);
+
+  --button-text: #281b0d;
+}
+
+[data-theme="light"] {
+  --bg: #fffdf8;
+  --surface: #ffffff;
+  --surface-hover: #fff9e9;
+  --surface-soft: #fff3cd;
+
+  --text: #30251b;
+  --text-secondary: #827363;
+
+  --border: #eee5d6;
+
+  --accent: #e4ae18;
+  --accent-soft: #f5d773;
+  --gradient: linear-gradient(135deg, #f3c632, #ffe78d);
+
+  --button-text: #30220d;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+
+  min-width: 320px;
+  min-height: 100vh;
+
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.app-container {
+  min-height: 100vh;
+  background: var(--bg);
+}
+
+.primary-button {
+  background: var(--gradient);
+  color: var(--button-text);
+
+  border: none;
+  border-radius: 12px;
+
+  padding: 12px 20px;
+
+  font-weight: 700;
+
+  transition: transform 0.2s ease, opacity 0.2s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+    opacity: 0.95;
+  }
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
